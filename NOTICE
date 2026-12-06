@@ -1,0 +1,13 @@
+rubiks-cube-solver
+Copyright (c) 2026 lebahclipper
+
+The solver in main.ts is an original implementation, written for the
+make.fun bounty rubiks-cube-solver-01-run-20261206. It implements Herbert
+Kociemba's two-phase algorithm (https://kociemba.org/cube.htm) from the
+published description of the algorithm: the cubie model, the coordinates
+(twist, flip, slice, corner and edge permutations, parity), the move and
+pruning tables, and the two-phase IDA* search are all written here from
+scratch. No code is copied from Kociemba's programs, from cubejs, or from
+any other solver; the three-orientation search (solving the cube conjugated
+by a whole-cube rotation and mapping the moves back) is the author's own
+addition.
